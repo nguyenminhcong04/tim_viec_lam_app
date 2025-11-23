@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1043261113746",
+    "firebase_url": "https://apptimviec-3b42e-default-rtdb.firebaseio.com",
+    "project_id": "apptimviec-3b42e",
+    "storage_bucket": "apptimviec-3b42e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043261113746:android:4898e4bd0ec758db1bed4b",
+        "android_client_info": {
+          "package_name": "com.example.apptuyendungvieclam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxt6tXCSOg2T5YjcxIGAlBy4XqMWSPu6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
